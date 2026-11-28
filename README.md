@@ -1,12 +1,10 @@
 # demo
 
 <p dir="rtl">📋_عرض تقديمي به بعض المعلومات.</p>
-🗃 
+🗃[PDF](./Doc%27s/pitch_deck_presentation.pdf)
 
-[View PDF](./Doc%27s/pitch_deck_presentation.pdf)
 
-<br />
-[PDF](./Doc%27s/pitch_deck_presentation.pdf).    
+ 
 
 
 
