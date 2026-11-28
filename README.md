@@ -1,5 +1,11 @@
 # demo
 
+<p dir="rtl">📋_عرض تقديمي به بعض المعلومات.</p>
+🗃 
+[PDF]("Doc's/pitch_deck_presentation.pdf").    
+
+
+<br />
 
 [🔊_demo_مقاطع صوتية بجودة عالية ]<br />
 [🔊_demo_مقطع 1 ](WAV/001.wav?raw=true)<br />
